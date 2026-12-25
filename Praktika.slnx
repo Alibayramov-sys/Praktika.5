@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Praktika/Praktika.csproj" />
+  <Project Path="Task 5/Task 5.csproj" Id="60d7d8ae-e3ed-4b9d-ab29-104874f090ff" />
+  <Project Path="Task2/Task2.csproj" />
+  <Project Path="Task3/Task3.csproj" />
+  <Project Path="Task4/Task4.csproj" />
+</Solution>
